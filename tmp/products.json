@@ -2,7 +2,7 @@
   {
     "id": 1,
     "name": "Laptop Pro",
-    "price": 1299,
+    "price": 1399,
     "category": "electronics",
     "description": "High-performance laptop",
     "image": "/img/laptop.jpg"
